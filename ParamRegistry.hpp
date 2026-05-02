@@ -81,7 +81,8 @@ class ParamRegistry
       return;
     }
 
-    XR_LOG_INFO("ParamServer: listening on 127.0.0.1:%d", port);
+    XR_LOG_INFO("ParamServer: listening on 127.0.0.1:%d",
+                static_cast<int>(port));
 
     while (true)
     {
